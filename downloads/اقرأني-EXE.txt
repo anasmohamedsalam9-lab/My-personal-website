@@ -1,0 +1,10 @@
+ضع هنا ملفات التوزيع بصيغة .exe بنفس الأسماء المستخدمة في index.html:
+
+ملاحظة: برنامج Nova يُحمّل من المجلد الأخو ../Nova/Nova.exe وليس من هنا.
+
+- mango-ocr-translator.exe
+- cyber-security-vault.exe
+- dataslate-manager.exe
+- flowmark-pdf-toolkit.exe
+
+إن كان اسم ملفك مختلفاً، عدّل الحقلين download و fileName في مصفوفة myPrograms.

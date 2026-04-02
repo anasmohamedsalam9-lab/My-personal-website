@@ -1,0 +1,10 @@
+ROBLOX ULTRA FIX (Egypt) - NOVA
+
+1. Open Nova.exe
+2. Go to the 'Gaming' (🎮 الألعاب) tab.
+3. Click the button: 'ROBLOX ULTRA FIX (Egypt)' (🛠️ إصلاح روبلوكس).
+4. Wait for the 'Repair complete!' message in the logs.
+5. Click 'IGNITE GAMING MODE' (🚀 تشغيل وضع الألعاب).
+6. Open Roblox and enjoy!
+
+Note: This bypasses the February 2026 Nationwide Block using DPI Fragmentation.
